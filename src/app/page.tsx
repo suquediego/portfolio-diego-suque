@@ -1,3 +1,4 @@
+import { ProfessionalWork } from "@/components/professional-work";
 import { FeaturedWork } from "@/components/featured-work";
 import { Footer } from "@/components/footer";
 import { Hero } from "@/components/hero";
@@ -8,6 +9,7 @@ export default function Home() {
     <main>
       <Navbar />
       <Hero />
+      <ProfessionalWork />
       <FeaturedWork />
       <Footer />
     </main>

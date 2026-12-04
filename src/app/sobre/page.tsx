@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 
+import { ProfessionalSkills } from "@/components/professional-work";
 import { PageShell } from "@/components/page-shell";
 import { SafeImage } from "@/components/safe-image";
 import { useTranslation } from "@/hooks/use-translation";
@@ -244,6 +245,7 @@ export default function SobrePage() {
   return (
     <PageShell variant="white">
       <AboutHero about={about} />
+      <ProfessionalSkills />
       <ExpandableGallery images={aboutGalleryImages} className="mt-10 p-4" />
       <ObservationAndMotion />
       <OriginStory origin={about.origin} />

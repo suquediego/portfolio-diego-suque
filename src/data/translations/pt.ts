@@ -26,9 +26,9 @@ export const pt = {
     designerTitle: "designer",
     coderTitle: "<coder>",
     designerText:
-      "Product Designer Pleno com experiência em produtos B2B, fintechs, KYC, dashboards operacionais, sistemas internos e fluxos críticos.",
+      "Product Designer com foco em produtos complexos: Trust & Safety, identidade digital, fintechs e plataformas corporativas.",
     coderText:
-      "Construo interfaces responsivas com foco em clareza, estrutura e implementação.",
+      "Conecto design, engenharia e IA aplicada por meio de protótipos funcionais, APIs e Design Systems.",
     portfolioCta: "Ver portfólio",
     frontendCta: "Ver front-end",
   },
@@ -69,7 +69,7 @@ export const pt = {
       eyebrow: "Portfolio",
       title: "Projetos",
       description:
-        "Uma seleção de produtos digitais, interfaces e experiências criadas para contextos financeiros, operacionais e digitais.",
+        "Projetos de identidade digital, pagamentos, educação e operações corporativas. Do discovery à viabilidade técnica.",
       otherProjectsTitle: "Outros projetos",
       reservedText:
         "Base reservada para conteúdo, imagens e recortes do projeto.",
@@ -79,7 +79,7 @@ export const pt = {
       eyebrow: "DIEGO SUQUE",
       title: "Sobre mim",
       description:
-        "Sou Diego Suque, carioca, curioso e observador. Antes das telas, existe alguém que gosta de entender como as coisas funcionam, cozinhar, treinar jiu-jitsu, consumir boas histórias e transformar ideias confusas em algo mais claro.",
+        "Sou Diego Suque, Product Designer com experiência em produtos B2B, identidade digital, prevenção a fraudes, fintechs e plataformas educacionais. Conecto discovery, design de interação, sistemas de design e viabilidade técnica para transformar problemas complexos em experiências claras.",
       chips: [
         "Rio de Janeiro",
         "Cozinha",

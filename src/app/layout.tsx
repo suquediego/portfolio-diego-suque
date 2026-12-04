@@ -10,9 +10,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Diego Suque | Product Designer e Front-end",
+  title: "Diego Suque | Product Design · Trust & Safety · Enterprise UX",
   description:
-    "Portfólio de Diego Suque, Product Designer com evolução em front-end.",
+    "Product Design para identidade digital, pagamentos e plataformas corporativas. Discovery, Design Systems, prototipação técnica e IA aplicada.",
 };
 
 export default function RootLayout({
