@@ -1,6 +1,7 @@
 "use client";
 
 import { PageShell } from "@/components/page-shell";
+import { ProfessionalWork } from "@/components/professional-work";
 import { WorkCard } from "@/components/work-card";
 import { works } from "@/data/works";
 import { useTranslation } from "@/hooks/use-translation";
@@ -25,6 +26,8 @@ export default function PortfolioPage() {
           {t.pages.portfolio.description}
         </p>
       </section>
+
+      <ProfessionalWork />
 
       <section className="mx-auto mt-16 max-w-[1180px]">
         <div className="grid gap-7 md:grid-cols-3">

@@ -28,9 +28,9 @@ export const en: Translation = {
     designerTitle: "designer",
     coderTitle: "<coder>",
     designerText:
-      "Mid-level Product Designer experienced in B2B products, fintechs, KYC, operational dashboards, internal systems, and critical flows.",
+      "Product Designer focused on complex products: Trust & Safety, digital identity, fintech and enterprise platforms.",
     coderText:
-      "I build responsive interfaces focused on clarity, structure, and implementation.",
+      "I connect design, engineering and applied AI through functional prototypes, APIs and design systems.",
     portfolioCta: "View portfolio",
     frontendCta: "View front-end",
   },
@@ -71,7 +71,7 @@ export const en: Translation = {
       eyebrow: "Portfolio",
       title: "Projects",
       description:
-        "A selection of digital products, interfaces, and experiences created for financial, operational, and digital contexts.",
+        "Digital identity, payments, education and enterprise operations. From discovery to technical feasibility.",
       otherProjectsTitle: "Other projects",
       reservedText:
         "Reserved base for content, images, and project excerpts.",
@@ -81,7 +81,7 @@ export const en: Translation = {
       eyebrow: "DIEGO SUQUE",
       title: "About me",
       description:
-        "I am Diego Suque, from Rio de Janeiro, curious and observant. Before the screens, there is someone who likes to understand how things work, cook, train jiu-jitsu, follow good stories, and turn confusing ideas into something clearer.",
+        "I'm Diego Suque, a Product Designer experienced in B2B products, digital identity, fraud prevention, fintech and educational platforms. I connect discovery, interaction design, design systems and technical feasibility to make complex problems clear.",
       chips: [
         "Rio de Janeiro",
         "Cooking",
