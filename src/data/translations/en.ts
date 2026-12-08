@@ -28,7 +28,7 @@ export const en: Translation = {
     designerTitle: "designer",
     coderTitle: "<coder>",
     designerText:
-      "Mid-level Product Designer experienced in B2B products, fintechs, KYC, operational dashboards, internal systems, and critical flows.",
+      "Senior Product Designer experienced in B2B products, fintechs, KYC, operational dashboards, internal systems, and critical flows.",
     coderText:
       "I build responsive interfaces focused on clarity, structure, and implementation.",
     portfolioCta: "View portfolio",
