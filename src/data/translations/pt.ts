@@ -26,7 +26,7 @@ export const pt = {
     designerTitle: "designer",
     coderTitle: "<coder>",
     designerText:
-      "Product Designer Pleno com experiência em produtos B2B, fintechs, KYC, dashboards operacionais, sistemas internos e fluxos críticos.",
+      "Product Designer Sênior com experiência em produtos B2B, fintechs, KYC, dashboards operacionais, sistemas internos e fluxos críticos.",
     coderText:
       "Construo interfaces responsivas com foco em clareza, estrutura e implementação.",
     portfolioCta: "Ver portfólio",
